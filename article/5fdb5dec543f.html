@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="韩联社首尔12月15日电 朝中社15日报道称，朝鲜国务委员会委员长金正恩当天就中国甘肃省和宁夏回族自治区发生地震向中国国家主席习近平致慰问电。">
+<title>金正恩就地震灾害向习近平致慰问电</title>
+<style>
+:root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--tx:#eee;--mut:#aaa;--bd:#383838;--acc:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:22px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main{max-width:820px;margin:0 auto;padding:0 14px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--bd);display:flex;gap:8px;align-items:center;z-index:5}
+.bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
+button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#readBtn{margin-left:auto;background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
+.meta{color:var(--mut);font-size:.78em;margin:6px 0}
+main p{margin:0 0 .9em;word-break:break-word}
+.links{font-size:.85em;margin:18px 0 32px}
+.links a,.meta a{color:var(--acc);word-break:break-all}
+.links li{margin-bottom:6px}
+#topBtn{position:fixed;right:14px;top:64px;z-index:60;padding:10px 14px;font-weight:700}
+</style>
+</head>
+<body>
+<header><nav class="bar" aria-label="文章工具">
+<a href="../index.html">← 返回列表</a>
+<button id="fontDown" aria-label="字体调小">A-</button>
+<button id="fontUp" aria-label="字体调大">A+</button>
+<button id="readBtn">已看完</button>
+</nav></header>
+<main>
+<article>
+<h1>金正恩就地震灾害向习近平致慰问电</h1>
+<p class="meta">2026-12-15 · 韩联社中文 · 单源未证实</p>
+<p>韩联社首尔12月15日电 朝中社15日报道称，朝鲜国务委员会委员长金正恩当天就中国甘肃省和宁夏回族自治区发生地震向中国国家主席习近平致慰问电。</p>
+<p>金正恩在慰问电中表示，我惊悉贵国甘肃省和宁夏回族自治区发生地震造成人员伤亡和财产损失的消息，向总书记同志、中国党和政府、人民以及受害者及其家属表示最诚挚的慰问。我们把兄弟般的中国人民所遭受的不幸和悲伤当作自己的痛苦。衷心希望灾害影响早日消除，灾区人民恢复平安和安定生活。</p>
+<p>当地时间14日凌晨，中国甘肃省白银市会宁县发生5.8级地震，已至少造成62人遇难。（完）</p>
+<p>资料图片：金正恩 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）</p>
+<p>【版权归韩联社所有，未经授权严禁转载复制和用于人工智能开发及利用】</p>
+
+<div class="links"><div class="meta">原文链接：</div><ul><li>韩联社中文 2026-12-15 <a href="https://cn.yna.co.kr/view/ACK20261215000500881" target="_blank" rel="noopener noreferrer">金正恩就地震灾害向习近平致慰问电</a></li></ul></div>
+</article>
+</main>
+<button id="topBtn" aria-label="回顶部">↑ TOP</button>
+<script>
+"use strict";
+var RK="金正恩就地震灾害向习近平致慰问电|https://cn.yna.co.kr/view/ACK20261215000500881";
+var FS=[16,18,20,22,24,26,28],fsi=3;
+try{var sv=parseInt(localStorage.getItem("dzt-font"),10);var ix=FS.indexOf(sv);if(ix>=0)fsi=ix}catch(e){}
+function applyFont(){document.body.style.fontSize=FS[fsi]+"px";
+ try{localStorage.setItem("dzt-font",String(FS[fsi]))}catch(e){}}
+applyFont();
+document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont()}};
+document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
+var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
+var rb=document.getElementById("readBtn");
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
+paint();
+rb.onclick=function(){
+ READ[RK]=1;
+ try{localStorage.setItem("dzt-read",JSON.stringify(READ));
+ var q=JSON.parse(localStorage.getItem("dzt-read-sync-queue")||"[]");
+ q.push({rk:RK,at:Date.now()});localStorage.setItem("dzt-read-sync-queue",JSON.stringify(q))}catch(e){}
+ paint();
+ location.href="../index.html"};
+var topBtn=document.getElementById("topBtn");
+
+topBtn.onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
+</script>
+</body>
+</html>
