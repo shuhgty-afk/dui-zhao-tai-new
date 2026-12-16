@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="这无法得出这个男生专门在日本作案的结论。但是作为一个人的底层观念，“恨”，“自私”，“牺牲他人”，“欺凌弱者”，“对生命的漠视”……这些因素结合起来，足以让一个人变成恶魔。谴责他很容易。我甚至也不想谴责他的妈妈，那是一个失败但痛苦的母亲。但是，要反思他的成长环境又太难了。">
+<title>城市的地得｜那个“恶魔”是怎样养成的</title>
+<style>
+:root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--tx:#eee;--mut:#aaa;--bd:#383838;--acc:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:22px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main{max-width:820px;margin:0 auto;padding:0 14px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--bd);display:flex;gap:8px;align-items:center;z-index:5}
+.bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
+button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#readBtn{margin-left:auto;background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
+.meta{color:var(--mut);font-size:.78em;margin:6px 0}
+main p{margin:0 0 .9em;word-break:break-word}
+.links{font-size:.85em;margin:18px 0 32px}
+.links a,.meta a{color:var(--acc);word-break:break-all}
+.links li{margin-bottom:6px}
+#topBtn{position:fixed;right:14px;top:64px;z-index:60;padding:10px 14px;font-weight:700}
+</style>
+</head>
+<body>
+<header><nav class="bar" aria-label="文章工具">
+<a href="../index.html">← 返回列表</a>
+<button id="fontDown" aria-label="字体调小">A-</button>
+<button id="fontUp" aria-label="字体调大">A+</button>
+<button id="readBtn">已看完</button>
+</nav></header>
+<main>
+<article>
+<h1>城市的地得｜那个“恶魔”是怎样养成的</h1>
+<p class="meta">Thu, 03 De · 中国数字时代 · 单源未证实 · 仅摘要</p>
+<p>这无法得出这个男生专门在日本作案的结论。但是作为一个人的底层观念，“恨”，“自私”，“牺牲他人”，“欺凌弱者”，“对生命的漠视”……这些因素结合起来，足以让一个人变成恶魔。谴责他很容易。我甚至也不想谴责他的妈妈，那是一个失败但痛苦的母亲。但是，要反思他的成长环境又太难了。</p><p class="meta">（仅摘要，全文见原文链接）</p>
+
+<div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代 Thu, 03 De <a href="https://chinadigitaltimes.net/chinese/734581.html" target="_blank" rel="noopener noreferrer">城市的地得｜那个“恶魔”是怎样养成的</a></li></ul></div>
+</article>
+</main>
+<button id="topBtn" aria-label="回顶部">↑ TOP</button>
+<script>
+"use strict";
+var RK="城市的地得｜那个“恶魔”是怎样养成的|https://chinadigitaltimes.net/chinese/734581.html";
+var FS=[16,18,20,22,24,26,28],fsi=3;
+try{var sv=parseInt(localStorage.getItem("dzt-font"),10);var ix=FS.indexOf(sv);if(ix>=0)fsi=ix}catch(e){}
+function applyFont(){document.body.style.fontSize=FS[fsi]+"px";
+ try{localStorage.setItem("dzt-font",String(FS[fsi]))}catch(e){}}
+applyFont();
+document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont()}};
+document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
+var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
+var rb=document.getElementById("readBtn");
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
+paint();
+rb.onclick=function(){
+ READ[RK]=1;
+ try{localStorage.setItem("dzt-read",JSON.stringify(READ));
+ var q=JSON.parse(localStorage.getItem("dzt-read-sync-queue")||"[]");
+ q.push({rk:RK,at:Date.now()});localStorage.setItem("dzt-read-sync-queue",JSON.stringify(q))}catch(e){}
+ paint();
+ location.href="../index.html"};
+var topBtn=document.getElementById("topBtn");
+
+topBtn.onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
+</script>
+</body>
+</html>
