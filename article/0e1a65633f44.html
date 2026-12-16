@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="询问了12天仍未知许志永目前基本健康和安全状况">
+<title>我和许志永结婚申请未果的</title>
+<style>
+:root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--tx:#eee;--mut:#aaa;--bd:#383838;--acc:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:22px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main{max-width:820px;margin:0 auto;padding:0 14px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--bd);display:flex;gap:8px;align-items:center;z-index:5}
+.bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
+button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#readBtn{margin-left:auto;background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
+.meta{color:var(--mut);font-size:.78em;margin:6px 0}
+main p{margin:0 0 .9em;word-break:break-word}
+.links{font-size:.85em;margin:18px 0 32px}
+.links a,.meta a{color:var(--acc);word-break:break-all}
+.links li{margin-bottom:6px}
+#topBtn{position:fixed;right:14px;top:64px;z-index:60;padding:10px 14px;font-weight:700}
+</style>
+</head>
+<body>
+<header><nav class="bar" aria-label="文章工具">
+<a href="../index.html">← 返回列表</a>
+<button id="fontDown" aria-label="字体调小">A-</button>
+<button id="fontUp" aria-label="字体调大">A+</button>
+<button id="readBtn">已看完</button>
+</nav></header>
+<main>
+<article>
+<h1>我和许志永结婚申请未果的</h1>
+<p class="meta">民生观察 · 单源未证实 · 全文</p>
+<p>询问了12天仍未知许志永目前基本健康和安全状况</p>
+<p>12月2日晚上，我收到了志永的一封信。拆开前我还在想，是不是他报平安了；打开一看，信是11月9日写的。按以往信件审核的时间来看，这还算正常，我对通信又被中断的担心少了一些。</p>
+<p>但这封信写在11月初，说明不了他现在的情况。12月3日上午，我又给监狱打了电话。监狱领导还是不在，我只能请工作人员帮忙转达：我最担心的是他24号之后的情况。如果监狱不方便直接答复，能不能换个方式让我们确认他平安，比如让他近期给我写封信，或者给家里打个电话，或者尽快审核我前几天寄过去的会见申请。在什么消息都没有的情况下，我们只能往最坏的地方想。工作人员说会如实记录、转达。</p>
+<p>12月4日，我又给他写了一封短信，一周前也写过一封，监狱都已签收。我只盼着他能早点收到、早点回信，哪怕只写一两句话，告诉我他好不好，我也能放心一些。</p>
+<p>从11月24日至今，给监狱和监狱管理局打了好几次问询反映电话，也给监狱寄了书面信函，都没有任何回应。他现在怎么样，我完全不知道。(责任编辑：民生编辑)</p>
+
+<div class="links"><div class="meta">原文链接：</div><ul><li>民生观察  <a href="https://www.msguancha.com/a/lanmu50/2026/1207/26098.html" target="_blank" rel="noopener noreferrer">我和许志永结婚申请未果的</a></li></ul></div>
+</article>
+</main>
+<button id="topBtn" aria-label="回顶部">↑ TOP</button>
+<script>
+"use strict";
+var RK="我和许志永结婚申请未果的|https://www.msguancha.com/a/lanmu50/2026/1207/26098.html";
+var FS=[16,18,20,22,24,26,28],fsi=3;
+try{var sv=parseInt(localStorage.getItem("dzt-font"),10);var ix=FS.indexOf(sv);if(ix>=0)fsi=ix}catch(e){}
+function applyFont(){document.body.style.fontSize=FS[fsi]+"px";
+ try{localStorage.setItem("dzt-font",String(FS[fsi]))}catch(e){}}
+applyFont();
+document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont()}};
+document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
+var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
+var rb=document.getElementById("readBtn");
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
+paint();
+rb.onclick=function(){
+ READ[RK]=1;
+ try{localStorage.setItem("dzt-read",JSON.stringify(READ));
+ var q=JSON.parse(localStorage.getItem("dzt-read-sync-queue")||"[]");
+ q.push({rk:RK,at:Date.now()});localStorage.setItem("dzt-read-sync-queue",JSON.stringify(q))}catch(e){}
+ paint();
+ location.href="../index.html"};
+var topBtn=document.getElementById("topBtn");
+
+topBtn.onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
+</script>
+</body>
+</html>
