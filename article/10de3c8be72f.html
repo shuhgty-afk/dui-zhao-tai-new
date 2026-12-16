@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="CDT 档案卡 标题： 谁家刹车国庆节还要上班啊 作者： 郝大星 发表日期： 2026.10.8 来源： 微信公众号-星球商业评论 主题归类： 华为 CDS收藏： 公民馆 版权说明： 该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。 详细版权说明 。 ">
+<title>星球商业评论｜谁家刹车国庆节还要上班啊</title>
+<style>
+:root{--bg:#fff;--tx:#1a1a1a;--mut:#666;--bd:#ddd;--acc:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--tx:#eee;--mut:#aaa;--bd:#383838;--acc:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:22px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main{max-width:820px;margin:0 auto;padding:0 14px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--bd);display:flex;gap:8px;align-items:center;z-index:5}
+.bar a{color:var(--tx);text-decoration:none;font-size:.88em;padding:6px 14px;border:1px solid var(--bd)}
+button{font:inherit;font-size:.88em;padding:6px 14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+#readBtn{margin-left:auto;background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+h1{font-size:1.2em;line-height:1.5;margin:16px 0 4px}
+.meta{color:var(--mut);font-size:.78em;margin:6px 0}
+main p{margin:0 0 .9em;word-break:break-word}
+.links{font-size:.85em;margin:18px 0 32px}
+.links a,.meta a{color:var(--acc);word-break:break-all}
+.links li{margin-bottom:6px}
+#topBtn{position:fixed;right:14px;top:64px;z-index:60;padding:10px 14px;font-weight:700}
+</style>
+</head>
+<body>
+<header><nav class="bar" aria-label="文章工具">
+<a href="../index.html">← 返回列表</a>
+<button id="fontDown" aria-label="字体调小">A-</button>
+<button id="fontUp" aria-label="字体调大">A+</button>
+<button id="readBtn">已看完</button>
+</nav></header>
+<main>
+<article>
+<h1>星球商业评论｜谁家刹车国庆节还要上班啊</h1>
+<p class="meta">2026-10-09 · 中国数字时代 · 单源未证实 · 仅摘要</p>
+<p>CDT 档案卡 标题： 谁家刹车国庆节还要上班啊 作者： 郝大星 发表日期： 2026.10.8 来源： 微信公众号-星球商业评论 主题归类： 华为 CDS收藏： 公民馆 版权说明： 该作品版权归原作者所有。中国数字时代仅对原作进行存档，以对抗中国的网络审查。 详细版权说明 。 国庆这种长假，大家要么在玩，要么在家躺着，但有一群朋友偷偷加了个班，然后在节后第一天给大家来了个大的。 10月1日和3日，懂车帝搞来两台尊界V800，进行了100km/h到0基础制动性能测试。用大白话说就是百公里时速一脚刹车踩死直到停车。 结果在懂车帝的摄像头下，两台车分别在第三次和第四次刹车时： 刹车踏板直接断了。 大星经常看车企发布会，大家现在都不怎么讲</p><p class="meta">（仅摘要，全文见原文链接）</p>
+
+<div class="links"><div class="meta">原文链接：</div><ul><li>中国数字时代 2026-10-09 <a href="https://chinadigitaltimes.net/chinese/732705.html" target="_blank" rel="noopener noreferrer">星球商业评论｜谁家刹车国庆节还要上班啊</a></li></ul></div>
+</article>
+</main>
+<button id="topBtn" aria-label="回顶部">↑ TOP</button>
+<script>
+"use strict";
+var RK="星球商业评论｜谁家刹车国庆节还要上班啊|https://chinadigitaltimes.net/chinese/732705.html";
+var FS=[16,18,20,22,24,26,28],fsi=3;
+try{var sv=parseInt(localStorage.getItem("dzt-font"),10);var ix=FS.indexOf(sv);if(ix>=0)fsi=ix}catch(e){}
+function applyFont(){document.body.style.fontSize=FS[fsi]+"px";
+ try{localStorage.setItem("dzt-font",String(FS[fsi]))}catch(e){}}
+applyFont();
+document.getElementById("fontDown").onclick=function(){if(fsi>0){fsi--;applyFont()}};
+document.getElementById("fontUp").onclick=function(){if(fsi<FS.length-1){fsi++;applyFont()}};
+var READ={};try{READ=JSON.parse(localStorage.getItem("dzt-read")||"{}")}catch(e){}
+var rb=document.getElementById("readBtn");
+function paint(){rb.textContent=READ[RK]?"✓ 已看完":"已看完";rb.className=READ[RK]?"on":"";rb.disabled=!!READ[RK]}
+paint();
+rb.onclick=function(){
+ READ[RK]=1;
+ try{localStorage.setItem("dzt-read",JSON.stringify(READ));
+ var q=JSON.parse(localStorage.getItem("dzt-read-sync-queue")||"[]");
+ q.push({rk:RK,at:Date.now()});localStorage.setItem("dzt-read-sync-queue",JSON.stringify(q))}catch(e){}
+ paint();
+ location.href="../index.html"};
+var topBtn=document.getElementById("topBtn");
+
+topBtn.onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
+</script>
+</body>
+</html>
