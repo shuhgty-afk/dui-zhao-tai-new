@@ -2,45 +2,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>仅摘要文章处理选择题</title>
 <style>body{font-family:sans-serif;font-size:20px;line-height:1.6;margin:16px;background:#faf7f2;color:#222}
-h1{font-size:26px}.card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 1px 6px #0002}
-.meta{color:#777;font-size:17px}.sum{background:#f3efe8;border-radius:10px;padding:12px}
-button{display:block;width:100%;font-size:21px;padding:16px;margin:10px 0;border-radius:12px;border:2px solid #b03a2e;background:#fff;text-align:left}
-button.sel{background:#b03a2e;color:#fff}.nav{display:flex;gap:10px}.nav button{text-align:center}
-a{color:#b03a2e;word-break:break-all}textarea{width:100%;height:140px;font-size:15px}</style></head>
+h1{font-size:26px}.card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 1px 6px #0002}</style></head>
 <body><h1>仅摘要文章处理选择题</h1>
-<p>能自动补全文的已补(434→499篇)。剩下 1 篇穷尽镜像/备份/转载/RSS分页/档案馆仍补不了,你点选项决定,不用打字。进度自动保存。</p>
-<div id="app"></div>
-<script>
-const Q=[{"qid": 1, "title": "Waiting for Karma in the Maskpark Scandal", "channel": "What's on Weibo", "date": "2025-08-03", "summary": "From Telegram to Shaolin Temple, the two scandals that rocked Chinese social media this week. The post Waiting for Karma in the Maskpark Scandal appeared first on Eye on Digital China .", "link": "https://www.whatsonweibo.com/waiting-for-karma-in-the-maskpark-scandal/", "reason": "付费墙;RSS分页encoded为空;转载聚合页正文错配(另一篇文章);原页正文错配;archive.org有存档但正文抓取被拒;精确搜索无转载全文"}];
-let ans=JSON.parse(localStorage.getItem('summary-quiz-ans')||'{}');
-let idx=Q.findIndex(q=>!ans[q.qid]); if(idx<0)idx=0;
-const OPTS=[['A','继续抓全文(镜像/转载再想办法)'],['B','保留仅摘要'],['C','删除,换一篇全文补位'],['D','跳过,暂时保留']];
-function render(){
- const q=Q[idx]; const done=Object.keys(ans).length;
- let h='<div class="card"><div class="meta">第 '+(idx+1)+' / '+Q.length+' 题 · 已答 '+done+'</div>';
- h+='<h2>'+q.title+'</h2><div class="meta">'+q.channel+' · '+q.date+'</div>';
- h+='<p class="sum">'+(q.summary||'(无摘要)')+'</p>';
- h+='<p class="meta">抓取失败原因:'+q.reason+'</p>';
- h+='<p>原文:<a href="'+q.link+'" target="_blank" rel="noopener">'+q.link+'</a></p>';
- for(const [k,label] of OPTS){
-   h+='<button class="'+(ans[q.qid]&&ans[q.qid].choice===k?'sel':'')+'" onclick="pick(\''+k+'\',\''+label+'\')">'+k+'. '+label+'</button>';
- }
- h+='<div class="nav"><button onclick="move(-1)">上一题</button><button onclick="move(1)">下一题/跳过</button></div></div>';
- h+='<p><button onclick="exportAns()">导出答题结果JSON(复制发回)</button></p><textarea id="out" readonly></textarea>';
- document.getElementById('app').innerHTML=h;
-}
-function pick(k,label){
- const q=Q[idx];
- ans[q.qid]={qid:q.qid,title:q.title,channel:q.channel,link:q.link,choice:k,label:label,at:new Date().toISOString()};
- localStorage.setItem('summary-quiz-ans',JSON.stringify(ans));
- const nxt=Q.findIndex((x,i)=>i>idx&&!ans[x.qid]);
- if(nxt>=0)idx=nxt; render();
-}
-function move(d){idx=Math.min(Q.length-1,Math.max(0,idx+d));render();}
-function exportAns(){
- const data={exported_at:new Date().toISOString(),total:Q.length,answered:Object.keys(ans).length,answers:Object.values(ans).sort((a,b)=>a.qid-b.qid)};
- const t=document.getElementById('out');t.value=JSON.stringify(data,null,1);t.select();
- if(navigator.clipboard)navigator.clipboard.writeText(t.value);
-}
-render();
-</script><footer style="padding:18px 16px 24px;text-align:center;color:#999;font-size:12px;line-height:1.7">本页内容抓取自公开来源，仅供个人学习交流，版权归原作者及原媒体所有，如有侵权请联系删除；内容不代表本站立场。</footer></body></html>
+<div class="card"><p>已全部处理:0题。新站500条已全全文(500/500),没有仅摘要文章了。</p>
+<p>最后一篇「Waiting for Karma in the Maskpark Scandal」已按选择C删除,换一篇全文补位。</p></div>
+<footer style="padding:18px 16px 24px;text-align:center;color:#999;font-size:12px;line-height:1.7">本页内容抓取自公开来源，仅供个人学习交流，版权归原作者及原媒体所有，如有侵权请联系删除；内容不代表本站立场。</footer></body></html>
